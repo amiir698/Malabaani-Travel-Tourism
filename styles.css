@@ -12,8 +12,6 @@ body{
     line-height:1.6;
 }
 
-/* Header */
-
 header{
     display:flex;
     justify-content:space-between;
@@ -22,7 +20,7 @@ header{
     color:white;
     padding:15px 50px;
     position:sticky;
-    top:0;
+    justify-content: center;
 }
 .logo{
 display:flex;
@@ -65,9 +63,7 @@ nav ul li a:hover{
     color:#ffd60a;
 }
 
-/* Hero */
-
-.hero{
+.shaqo{
     height:90vh;
     display:flex;
     flex-direction:column;
@@ -81,18 +77,18 @@ nav ul li a:hover{
     color:white;
 }
 
-.hero h2{
+.shaqo h2{
     font-size:50px;
     margin-bottom:20px;
 }
 
-.hero p{
+.shaqo p{
     font-size:20px;
     margin-bottom:25px;
 }
 
-.btn{
-    display:inline-block;
+.xariif{
+    display: block;
     background:#00b4d8;
     color:white;
     padding:12px 28px;
@@ -101,18 +97,16 @@ nav ul li a:hover{
     transition:.3s;
 }
 
-.btn:hover{
+.xariif:hover{
     background:#0096c7;
 }
 
-/* Services */
-
-.services{
+.adeeg{
     padding:70px 40px;
     text-align:center;
 }
 
-.services h2{
+.adeeg h2{
     margin-bottom:40px;
     font-size:35px;
 }
@@ -142,8 +136,6 @@ nav ul li a:hover{
     color:#0077b6;
 }
 
-/* Footer */
-
 footer{
     background:#023047;
     color:white;
@@ -157,15 +149,41 @@ footer{
 
 header{
     flex-direction:column;
+    display: flex;
+    align-items: center;
+    padding: 15px;
 }
+.logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.logo img{
+    width: 70px;
+    height: 70px;
+}
+.logo h2{
+    font-size: 28px;
+    margin: 10px 0;
+}
+
 
 nav ul{
     flex-direction:column;
-    margin-top:15px;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+}
+.shaqo{
+    height: 70hv;
 }
 
-.hero h2{
+.shaqo h1{
     font-size:35px;
+}
+.shaqo p{
+    font-size: 18px;
 }
 
 }
@@ -235,7 +253,7 @@ border-radius:15px;
 font-size:16px;
 }
 
-form .btn{
+form .xariif{
 margin-top:20px;
 border:none;
 }
