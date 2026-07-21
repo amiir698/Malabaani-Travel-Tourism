@@ -131,6 +131,10 @@ footer {
 }
 
 @media screen and (max-width:576px) {
+    body {
+        height: 80vh;
+        width: auto;
+    }
 
     header {
         flex-direction: column;
@@ -141,11 +145,6 @@ footer {
     .logo {
         flex-direction: column;
         text-align: center;
-    }
-
-    .logo img {
-        width: 70px;
-        height: 70px;
     }
 
     .logo h1,
@@ -163,7 +162,7 @@ footer {
     }
 
     .shaqo {
-        height: 100vh;
+        height: 80vh;
         padding: 20px;
     }
 
@@ -186,7 +185,7 @@ footer {
 
     .gallery img {
         width: 95%;
-        height: auto;
+        height: 80vh;
     }
 
     .one {
@@ -200,6 +199,7 @@ footer {
 
     form {
         width: 95%;
+
     }
 
 }
