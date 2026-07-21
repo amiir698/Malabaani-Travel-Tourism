@@ -27,7 +27,8 @@ header {
 }
 
 .logo {
-    align-items: cent;
+    display: flex;
+    align-items: center;
 }
 
 .logo h1 {
@@ -130,78 +131,138 @@ footer {
     padding: 20px;
 }
 
-@media screen and (max-width:576px) {
-    body {
-        height: 80vh;
-        width: auto;
+@media screen and (max-width:576px){
+
+    body{
+        padding-top:130px;
     }
 
-    header {
-        flex-direction: column;
-        align-items: center;
-        padding: 15px;
+    header{
+        flex-direction:column;
+        padding:15px;
+        gap:15px;
     }
 
-    .logo {
-        flex-direction: column;
-        text-align: center;
+    .logo h1{
+        font-size:22px;
+        text-align:center;
     }
 
-    .logo h1,
-    .logo h2 {
-        font-size: 22px;
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+        gap:12px;
     }
 
-    nav ul {
-        flex-direction: column;
-        gap: 10px;
+    nav ul li{
+        margin:0;
     }
 
-    nav ul li {
-        margin: 0;
+    .shaqo{
+        min-height:70vh;
+        padding:20px;
     }
 
-    .shaqo {
-        height: 40vh;
-        padding: 20px;
-        background-size: cover;
-        background-position: center;
+    .shaqo h2{
+        font-size:32px;
     }
 
-    .shaqo h2 {
-        font-size: 35px;
+    .shaqo p{
+        font-size:17px;
     }
 
-    .shaqo p {
-        font-size: 18px;
+    .adeeg{
+        padding:40px 20px;
     }
 
-    .cards {
-        flex-direction: column;
-        align-items: center;
+    .cards{
+        flex-direction:column;
+        align-items:center;
     }
 
-    .card {
-        width: 95%;
+    .card{
+        width:100%;
     }
 
-    .gallery img {
-        width: 95%;
-        height: 80vh;
+    .one{
+        width:100%;
+        padding:20px;
     }
 
-    .one {
-        width: 95%;
+    form{
+        width:100%;
     }
 
-    table {
-        display: block;
-        overflow-x: auto;
+    .gallery img{
+        width:100%;
+        height:auto;
     }
 
-    form {
-        width: 95%;
+    table{
+        display:block;
+        overflow-x:auto;
+    }
 
+}
+
+@media screen and (min-width:577px) and (max-width:768px){
+
+    body{
+        padding-top:100px;
+    }
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .logo h1{
+        font-size:28px;
+        text-align:center;
+    }
+
+    nav ul{
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:15px;
+    }
+
+    nav ul li{
+        margin:0;
+    }
+
+    .shaqo{
+        min-height:80vh;
+    }
+
+    .shaqo h2{
+        font-size:42px;
+    }
+
+    .cards{
+        justify-content:center;
+    }
+
+    .card{
+        width:45%;
+    }
+
+    .gallery img{
+        width:45%;
+        height:220px;
+    }
+
+    .one{
+        width:90%;
+    }
+
+    form{
+        width:90%;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
     }
 
 }
