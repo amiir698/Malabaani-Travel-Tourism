@@ -164,6 +164,7 @@ footer {
     .shaqo {
         height: 80vh;
         padding: 20px;
+        background-size: cover;
     }
 
     .shaqo h2 {
